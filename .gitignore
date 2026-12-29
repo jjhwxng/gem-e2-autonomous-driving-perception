@@ -1,0 +1,8 @@
+build/
+install/
+log/
+__pycache__*/
+.vscode/
+COLCON_IGNORE
+*metadata.json
+/GEM_demo_2026-12-08/code/yolov8n.pt

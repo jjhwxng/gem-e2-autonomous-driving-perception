@@ -1,0 +1,39 @@
+{
+  "camera": {
+    "fx": 263.7889709472656,
+    "fy": 263.7889709472656,
+    "cx": 308.12298583984375,
+    "cy": 179.60777282714844,
+    "width": 640,
+    "height": 360,
+    "cam_height": 1.8432599923138782,
+    "pitch_deg": 4.182312987545487,
+    "roll_deg": 0.5573489654278234,
+    "yaw_deg": 0.6477359515534522,
+    "cam_x": 1.2540124973960505,
+    "cam_y": 0.06
+  },
+  "vehicle": {
+    "wheelbase": 1.75,
+    "rear_axle_x_in_base_link": -0.87
+  },
+  "source": {
+    "bag": "/mnt/d/ECE484/FinalProject/data/bags/rosbag_all/rosbag2_2026_11_12-15_04_07_0.db3",
+    "intrinsics": "/zed/zed_node/rgb/camera_info",
+    "pose": "height, pitch, roll, yaw fitted from road motion on straights (calibrate_camera.py)",
+    "position": "cam_x and cam_y from /tf_static (vehicle model, not measured)",
+    "motion_pairs": 79,
+    "motion_correlation": 0.8177260968734082,
+    "vehicle_model_height": 1.805499791692707,
+    "vehicle_model_pitch_deg": 2.8647889756541045,
+    "vehicle_model_correlation": 0.36248080115104886,
+    "lane_line_vanishing_point": [
+      310.090801945074,
+      158.8762179699201
+    ],
+    "fitted_vanishing_point": [
+      310.92546375967873,
+      160.29001488790956
+    ]
+  }
+}

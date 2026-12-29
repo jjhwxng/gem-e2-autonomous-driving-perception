@@ -1,0 +1,8 @@
+{
+  "fix_frame_id": "base_link",
+  "imu_frame_id": "imu_link",
+  "gnss_forward_m": -0.186229,
+  "gnss_left_m": 0.0,
+  "yaw_bias_deg": 0.295033,
+  "steering_preview_s": 0.0
+}
