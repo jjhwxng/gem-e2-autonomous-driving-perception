@@ -5,9 +5,6 @@ root=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 cd "$root"
 source "${GEM_ROS_SETUP:-/opt/ros/jazzy/setup.bash}"
 track="$root/results/simulation"
-if [[ ! -f "$track/track_geometry.npz" ]]; then
-    track="$root/../results/simulation"
-fi
 
 # Keep the simulation off the vehicle network and use only /gem_sim topics.
 unset ROS_LOCALHOST_ONLY ROS_STATIC_PEERS

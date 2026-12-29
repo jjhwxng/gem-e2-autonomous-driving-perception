@@ -7,7 +7,7 @@ OUT=$2
 NAME=$3
 shift 3
 HERE=$(cd "$(dirname "$0")" && pwd)
-STARTER=$HERE/../../../reference/gem_ws/src/vehicle_drivers/gem_gnss_control/gem_gnss_control
+STARTER="$HERE/../../vehicle_drivers/gem_gnss_control/gem_gnss_control"
 source /opt/ros/jazzy/setup.bash
 source ~/gem_test_ws/install/setup.bash
 export ROS_DOMAIN_ID=${GEM_TEST_DOMAIN:-85}
@@ -34,7 +34,7 @@ trap 'exit 143' TERM
 python3 -u test_tools/fake_pacmod.py --log "$OUT/pacmod.csv" \
     --ros-args -r /zed/zed_node/rgb/camera_info:=/desk/camera/camera_info > "$OUT/pacmod.txt" 2>&1 &
 pids+=("$!")
-python3 -u "$STARTER/joystick_command.py" > "$OUT/joystick_command.txt" 2>&1 &   # the starter code's own node
+python3 -u "$STARTER/joystick_command.py" > "$OUT/joystick_command.txt" 2>&1 &
 pids+=("$!")
 python3 -u test_tools/desk_camera_replay.py --ros-args -p use_sim_time:=true > "$OUT/camera_replay.txt" 2>&1 &
 pids+=("$!")

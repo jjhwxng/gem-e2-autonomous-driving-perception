@@ -9,8 +9,7 @@ from xml.etree import ElementTree as ET
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
-ASSET_ROOT = ROOT if (ROOT / "reference").is_dir() else ROOT.parent
-MESHES = ASSET_ROOT / "reference/gem_ws/src/vehicle_drivers/gem_description/meshes/e2"
+MESHES = ROOT / "vehicle_drivers/gem_description/meshes/e2"
 
 
 def element(parent, tag, value=None, **attributes):
@@ -177,7 +176,7 @@ def add_vehicle(world, vehicle, camera, start, heading, rate):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--track", type=Path, default=ASSET_ROOT / "results/simulation")
+    parser.add_argument("--track", type=Path, default=ROOT / "results/simulation")
     parser.add_argument("--out", type=Path, default=ROOT / "results/gazebo")
     parser.add_argument("--surface", choices=("photo", "ideal"), default="photo")
     parser.add_argument("--start-m", type=float, default=0)

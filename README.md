@@ -19,9 +19,9 @@ Closed-course testing demonstrated lane following on straight and curved section
 
 ## Repository layout
 
-- [`GEM_demo_2026-12-08/code/`](GEM_demo_2026-12-08/code) contains the autonomy node, perception and control modules, calibration, and map data.
-- [`simulation/`](GEM_demo_2026-12-08/code/simulation) contains course and Gazebo simulation tools.
-- [`test_tools/`](GEM_demo_2026-12-08/code/test_tools) contains regression tests, bag replay harnesses, and simulated PACMod inputs.
+- [`code/`](code) contains the autonomy node, perception and control modules, calibration, and map data.
+- [`code/simulation/`](code/simulation) contains course and Gazebo simulation tools.
+- [`code/test_tools/`](code/test_tools) contains regression tests, bag replay harnesses, and simulated PACMod inputs.
 - [`basic_launch/`](basic_launch), [`vehicle_drivers/`](vehicle_drivers), and [`hardware_drivers/`](hardware_drivers) contain ROS 2 launch files, platform packages, and upstream integrations. Bundled drivers retain their own license notices.
 
 ## Offline replay
@@ -30,7 +30,7 @@ With Python, NumPy, OpenCV, and a ROS 2 camera recording in SQLite (`.db3`) form
 
 ```bash
 python -m pip install numpy opencv-python
-cd GEM_demo_2026-12-08/code
+cd code
 python run_on_bag.py --bag /path/to/rosbag --out replay-output --no-video
 ```
 
