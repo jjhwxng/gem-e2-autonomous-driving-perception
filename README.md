@@ -4,7 +4,7 @@ A ROS 2 autonomy stack for a low-speed GEM e2 electric vehicle. The vehicle foll
 
 ## My contribution
 
-I owned the project codebase and integrated the full perception-to-control pipeline, including camera calibration and lane tracking, YOLOv8n detection and range estimation, map-assisted guidance, steering and speed control, and the stop/yield state machine. I validated the pipeline with ROS bag replay, Gazebo simulation, and closed-course GEM e2 testing.
+I integrated the full perception-to-control pipeline, including camera calibration and lane tracking, YOLOv8n detection and range estimation, map-assisted guidance, steering and speed control, and the stop/yield state machine. I validated the pipeline with ROS bag replay, Gazebo simulation, and closed-course GEM e2 testing.
 
 ## How it works
 
